@@ -1,0 +1,7 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <ItemGroup>
+    <ProjectReference Include="../Pay.Infrastructure/Pay.Infrastructure.csproj" />
+    <ProjectReference Include="../../../BuildingBlocks/His.Web/His.Web.csproj" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Design" PrivateAssets="all" />
+  </ItemGroup>
+</Project>

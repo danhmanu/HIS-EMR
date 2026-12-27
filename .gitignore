@@ -1,0 +1,11 @@
+bin/
+obj/
+.vs/
+.vscode/
+*.user
+*.bak
+node_modules/
+dist/
+.angular/
+logs/
+backend/config/local.json

@@ -1,0 +1,11 @@
+{
+  "profiles": {
+    "Pay.Api": {
+      "commandName": "Project",
+      "applicationUrl": "http://localhost:5103",
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development"
+      }
+    }
+  }
+}

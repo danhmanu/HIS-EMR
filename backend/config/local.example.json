@@ -1,0 +1,14 @@
+{
+  "ConnectionStrings": {
+    "MySql": "Server=localhost;Port=3306;User ID=<user>;Password=<password>"
+  },
+  "Jwt": {
+    "Key": "<chuỗi ngẫu nhiên từ 32 ký tự>"
+  },
+  "EventBus": {
+    "InternalKey": "<chuỗi ngẫu nhiên>"
+  },
+  "Seed": {
+    "DemoPassword": "<mật khẩu cho các tài khoản demo>"
+  }
+}

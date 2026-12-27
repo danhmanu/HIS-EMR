@@ -1,0 +1,35 @@
+<Solution>
+  <Folder Name="/src/" />
+  <Folder Name="/src/BuildingBlocks/">
+    <Project Path="src/BuildingBlocks/His.Application/His.Application.csproj" />
+    <Project Path="src/BuildingBlocks/His.Contracts/His.Contracts.csproj" />
+    <Project Path="src/BuildingBlocks/His.Infrastructure/His.Infrastructure.csproj" />
+    <Project Path="src/BuildingBlocks/His.SharedKernel/His.SharedKernel.csproj" />
+    <Project Path="src/BuildingBlocks/His.Web/His.Web.csproj" />
+  </Folder>
+  <Folder Name="/src/Gateway/">
+    <Project Path="src/Gateway/His.Gateway/His.Gateway.csproj" />
+  </Folder>
+  <Folder Name="/src/Services/" />
+  <Folder Name="/src/Services/Emr/">
+    <Project Path="src/Services/Emr/Emr.Api/Emr.Api.csproj" />
+    <Project Path="src/Services/Emr/Emr.Application/Emr.Application.csproj" />
+    <Project Path="src/Services/Emr/Emr.Domain/Emr.Domain.csproj" />
+    <Project Path="src/Services/Emr/Emr.Infrastructure/Emr.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/src/Services/Pay/">
+    <Project Path="src/Services/Pay/Pay.Api/Pay.Api.csproj" />
+    <Project Path="src/Services/Pay/Pay.Application/Pay.Application.csproj" />
+    <Project Path="src/Services/Pay/Pay.Domain/Pay.Domain.csproj" />
+    <Project Path="src/Services/Pay/Pay.Infrastructure/Pay.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/src/Services/Pha/">
+    <Project Path="src/Services/Pha/Pha.Api/Pha.Api.csproj" />
+    <Project Path="src/Services/Pha/Pha.Application/Pha.Application.csproj" />
+    <Project Path="src/Services/Pha/Pha.Domain/Pha.Domain.csproj" />
+    <Project Path="src/Services/Pha/Pha.Infrastructure/Pha.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/His.UnitTests/His.UnitTests.csproj" />
+  </Folder>
+</Solution>

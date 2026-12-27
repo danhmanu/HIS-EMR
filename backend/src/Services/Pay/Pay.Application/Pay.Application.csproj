@@ -1,0 +1,6 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <ProjectReference Include="../Pay.Domain/Pay.Domain.csproj" />
+    <ProjectReference Include="../../../BuildingBlocks/His.Application/His.Application.csproj" />
+  </ItemGroup>
+</Project>

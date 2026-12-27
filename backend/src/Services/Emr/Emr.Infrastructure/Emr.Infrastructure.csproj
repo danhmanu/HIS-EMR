@@ -1,0 +1,6 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <ProjectReference Include="../Emr.Application/Emr.Application.csproj" />
+    <ProjectReference Include="../../../BuildingBlocks/His.Infrastructure/His.Infrastructure.csproj" />
+  </ItemGroup>
+</Project>
